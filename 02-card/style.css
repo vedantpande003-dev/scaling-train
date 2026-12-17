@@ -1,0 +1,90 @@
+@font-face {
+    font-family: Inter;
+    src: url(./Assets/fonts/Inter_24pt-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter';
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    line-height: 1.5;
+}
+
+#background {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#card {
+    height: 750px;
+    width: 410px;
+    background-color: white;
+    position: absolute;
+    left: 40%;
+    top: 10%;
+    border: 9px solid white;
+    border-radius: 45px;
+    padding: 5px;
+}
+
+#data {
+    height: 500px;
+    width: 380px;
+    /* padding: 5px; */
+}
+
+#data>img {
+    height: 530px;
+    width: 380px;
+    border-radius: 45px;
+    /* border: 0.3px solid black; */
+    padding: 2.5px;
+}
+
+#data>h3 {
+    padding: 2px 15px;
+    font-weight: 900;
+    font-size: 27px;
+    margin: 2%;
+}
+
+#data>h3>i {
+    color: rgba(2, 91, 2, 0.874);
+}
+
+#data>p {
+    margin: 2% 21px;
+    font-weight: 400;
+    padding: 1px;
+}
+
+#info {
+    margin-left: 5%;
+    font-size: 20px;
+}
+
+#info>i {
+    padding: 16px;
+}
+
+#info>button {
+    padding: 15px;
+    margin-left: 15px;
+    font-size: 20px;
+    border-radius: 50px;
+    border: 2px solid whitesmoke;
+}
+
+button:hover {
+    color: black;
+    background: rgba(16, 10, 4, 0.268);
+    border: 4px solid darkblue;
+}
