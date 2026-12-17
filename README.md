@@ -16,10 +16,10 @@ Each folder starts with a prefix that shows where the exercise came from:
 
 ## Projects
 
-| Folder | Source | What I practiced |
-|---|---|---|
-| asg-01-apple-homepage | Teacher assignment | first full webpage, basic layout |
-
+| Folder |What I practiced |
+|---|---|
+| 01-apple-homepage | first full webpage, basic layout |
+| 02-card| basic layout |
 ## How to run
 
 Open the `index.html` file inside any folder in your browser. No setup needed.
